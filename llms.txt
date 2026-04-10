@@ -1,0 +1,23 @@
+# Venkatesh A G E Resume
+
+This page is a professional profile for Venkatesh A G E, an SEO Manager based in Bengaluru, India.
+
+## Summary
+
+- SEO Manager with experience in technical SEO, on-page SEO, content strategy, answer engine optimization, and organic growth systems
+- Background includes B2B SaaS SEO, Webflow-led website strategy, and SEO-led conversion growth
+- Experience includes cross-functional collaboration with product, engineering, design, and content teams
+
+## Key strengths
+
+- Technical SEO and crawl/indexation improvements
+- Content architecture and keyword intent mapping
+- Structured data and schema implementation
+- Core Web Vitals and website performance alignment
+- Organic traffic growth and conversion-focused SEO
+
+## Contact
+
+- LinkedIn: https://www.linkedin.com/in/ageven
+- Email: agevenkat@gmail.com
+- Location: Bengaluru, India
